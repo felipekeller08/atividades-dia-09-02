@@ -1,0 +1,14 @@
+C:\Users\452114624\Documents\atividade c#\bin\Debug\net8.0\atividade c#.exe
+C:\Users\452114624\Documents\atividade c#\bin\Debug\net8.0\atividade c#.deps.json
+C:\Users\452114624\Documents\atividade c#\bin\Debug\net8.0\atividade c#.runtimeconfig.json
+C:\Users\452114624\Documents\atividade c#\bin\Debug\net8.0\atividade c#.dll
+C:\Users\452114624\Documents\atividade c#\bin\Debug\net8.0\atividade c#.pdb
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.AssemblyInfoInputs.cache
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.AssemblyInfo.cs
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.csproj.CoreCompileInputs.cache
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.dll
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\refint\atividade c#.dll
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.pdb
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\atividade c#.genruntimeconfig.cache
+C:\Users\452114624\Documents\atividade c#\obj\Debug\net8.0\ref\atividade c#.dll
